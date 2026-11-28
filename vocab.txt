@@ -1,0 +1,645 @@
+# format: level|type|topic|English|Russian|example|translation
+A2|word|daily|afford|позволить себе|I can't afford a new phone right now.|Я сейчас не могу позволить себе новый телефон.
+A2|word|daily|avoid|избегать|Try to avoid eating too much sugar.|Старайся не есть слишком много сахара.
+A2|word|daily|borrow|брать взаймы|Can I borrow your charger?|Можно одолжить твою зарядку?
+A2|word|daily|lend|давать взаймы|Could you lend me your pen?|Можешь одолжить мне ручку?
+A2|word|daily|improve|улучшать|I want to improve my English.|Я хочу улучшить свой английский.
+A2|word|daily|instead|вместо этого|Let's walk instead.|Давай вместо этого пойдём пешком.
+A2|word|daily|probably|вероятно, скорее всего|I'll probably be late today.|Скорее всего, я сегодня опоздаю.
+A2|word|daily|enough|достаточно|We have enough time.|У нас достаточно времени.
+A2|word|daily|almost|почти|I'm almost ready.|Я почти готов.
+A2|word|daily|already|уже|I've already eaten.|Я уже поел.
+A2|word|daily|yet|ещё; уже (в вопросах)|Have you finished yet?|Ты уже закончил?
+A2|word|daily|still|всё ещё|Are you still working?|Ты всё ещё работаешь?
+A2|word|daily|usually|обычно|I usually get up at seven.|Обычно я встаю в семь.
+A2|word|daily|sometimes|иногда|Sometimes I work from home.|Иногда я работаю из дома.
+A2|word|daily|especially|особенно|I like tea, especially green tea.|Я люблю чай, особенно зелёный.
+A2|word|daily|exactly|точно, именно|That's exactly what I need.|Это именно то, что мне нужно.
+A2|word|daily|perhaps|возможно|Perhaps we can meet tomorrow.|Возможно, мы встретимся завтра.
+A2|word|daily|however|однако|It's cheap; however, it's not very good.|Это дёшево, однако не очень хорошо.
+A2|word|daily|although|хотя|Although I'm tired, I'll go.|Хотя я устал, я пойду.
+A2|word|daily|during|во время|Don't use your phone during the film.|Не пользуйся телефоном во время фильма.
+A2|word|daily|until|до (момента)|I'll wait until six.|Я подожду до шести.
+A2|word|daily|while|пока, в то время как|I listen to music while I cook.|Я слушаю музыку, пока готовлю.
+A2|word|daily|unless|если не|I won't go unless you come with me.|Я не пойду, если ты не пойдёшь со мной.
+A2|word|daily|choose|выбирать|You can choose any colour.|Можешь выбрать любой цвет.
+A2|word|daily|decide|решать|We need to decide today.|Нам нужно решить сегодня.
+A2|word|daily|prefer|предпочитать|I prefer coffee to tea.|Я предпочитаю кофе чаю.
+A2|word|daily|expect|ожидать|I expect a call this evening.|Я ожидаю звонка сегодня вечером.
+A2|word|daily|happen|случаться|What happened yesterday?|Что случилось вчера?
+A2|word|daily|offer|предлагать|They offered me a cup of tea.|Они предложили мне чашку чая.
+A2|word|daily|allow|позволять|They don't allow dogs here.|Здесь не разрешают собак.
+A2|word|daily|explain|объяснять|Can you explain this rule?|Можешь объяснить это правило?
+A2|word|daily|remember|помнить|Do you remember her name?|Ты помнишь её имя?
+A2|word|daily|forget|забывать|Don't forget your keys.|Не забудь ключи.
+A2|word|daily|promise|обещать|I promise to call you.|Обещаю позвонить тебе.
+A2|word|daily|suggest|предлагать идею|I suggest taking a taxi.|Я предлагаю взять такси.
+A2|word|daily|agree|соглашаться|I agree with you.|Я согласен с тобой.
+A2|word|daily|disagree|не соглашаться|I disagree with that idea.|Я не согласен с этой идеей.
+A2|word|daily|believe|верить|I believe you.|Я тебе верю.
+A2|word|daily|realise|осознавать|I didn't realise it was so late.|Я не осознавал, что уже так поздно.
+A2|word|daily|notice|замечать|Did you notice the new sign?|Ты заметил новую вывеску?
+A2|word|daily|mean|означать|What does this word mean?|Что означает это слово?
+A2|word|daily|matter|иметь значение|It doesn't matter to me.|Для меня это не имеет значения.
+A2|word|daily|seem|казаться|You seem tired.|Ты кажешься уставшим.
+A2|word|daily|keep|держать, сохранять|Keep the door closed.|Держи дверь закрытой.
+A2|word|daily|bring|приносить|Please bring your passport.|Пожалуйста, принеси паспорт.
+A2|word|daily|carry|нести|Can you carry this bag?|Можешь понести эту сумку?
+A2|word|daily|return|возвращать(ся)|I'll return the book tomorrow.|Я верну книгу завтра.
+A2|word|daily|receive|получать|Did you receive my message?|Ты получил моё сообщение?
+A2|word|daily|send|отправлять|Send me the address, please.|Пришли мне адрес, пожалуйста.
+A2|word|daily|share|делиться|Let's share a pizza.|Давай разделим пиццу.
+A2|word|daily|spend|тратить, проводить|I spend an hour reading every day.|Я каждый день провожу час за чтением.
+A2|word|daily|save|сохранять, экономить|I'm trying to save money.|Я стараюсь копить деньги.
+A2|word|daily|waste|тратить впустую|Don't waste your time.|Не трать время впустую.
+A2|word|daily|fix|чинить|Can you fix my bike?|Можешь починить мой велосипед?
+A2|word|daily|break|ломать|Be careful not to break the glass.|Осторожно, не разбей стакан.
+A2|word|daily|remove|убирать, удалять|Remove your shoes at the door.|Сними обувь у двери.
+A2|word|daily|replace|заменять|We need to replace the battery.|Нам нужно заменить батарейку.
+A2|word|daily|available|доступный, свободный|Are you available on Friday?|Ты свободен в пятницу?
+A2|word|daily|busy|занятый|I'm busy at the moment.|Я сейчас занят.
+A2|word|daily|comfortable|удобный|These shoes are comfortable.|Эти туфли удобные.
+A2|word|daily|convenient|удобный (по обстоятельствам)|Is this time convenient for you?|Тебе удобно это время?
+A2|word|daily|necessary|необходимый|Is it really necessary?|Это действительно необходимо?
+A2|word|daily|possible|возможный|Is it possible to change the date?|Можно ли изменить дату?
+A2|word|daily|similar|похожий|Our ideas are very similar.|Наши идеи очень похожи.
+A2|word|daily|different|разный, отличающийся|Let's try something different.|Давай попробуем что-нибудь другое.
+A2|word|daily|usual|обычный|I'll have my usual coffee.|Мне мой обычный кофе.
+A2|word|daily|careful|осторожный|Be careful on the stairs.|Будь осторожен на лестнице.
+A2|word|daily|quiet|тихий|It's very quiet here.|Здесь очень тихо.
+A2|word|daily|noisy|шумный|The neighbours are noisy.|Соседи шумные.
+A2|word|daily|crowded|переполненный|The bus was crowded.|Автобус был переполнен.
+A2|word|daily|empty|пустой|The fridge is empty.|Холодильник пустой.
+A2|word|daily|full|полный|My bag is full.|Моя сумка полная.
+A2|word|daily|useful|полезный|That's a useful tip.|Это полезный совет.
+A2|word|daily|simple|простой|The instructions are simple.|Инструкции простые.
+A2|word|daily|common|распространённый|It's a common mistake.|Это распространённая ошибка.
+A2|word|daily|rare|редкий|Snow is rare here.|Снег здесь бывает редко.
+A2|word|daily|safe|безопасный|Is it safe to walk here at night?|Здесь безопасно гулять ночью?
+A2|word|daily|dangerous|опасный|It's dangerous to drive so fast.|Опасно ехать так быстро.
+A2|word|daily|ready|готовый|Are you ready to leave?|Ты готов уходить?
+A2|word|daily|alone|один, в одиночестве|I live alone.|Я живу один.
+A2|word|daily|together|вместе|Let's go together.|Давай пойдём вместе.
+A2|word|daily|nearby|поблизости|Is there a shop nearby?|Есть ли магазин поблизости?
+A2|word|daily|abroad|за границей|She's studying abroad.|Она учится за границей.
+A2|word|daily|somewhere|где-нибудь|Let's sit somewhere quiet.|Давай сядем где-нибудь в тихом месте.
+A2|word|daily|anywhere|где угодно; где-нибудь|Can we sit anywhere?|Мы можем сесть где угодно?
+A2|word|daily|everywhere|везде|I looked everywhere.|Я искал везде.
+A2|word|daily|reason|причина|What's the reason for the delay?|В чём причина задержки?
+A2|word|daily|chance|шанс, возможность|Give me another chance.|Дай мне ещё один шанс.
+A2|word|daily|choice|выбор|It's your choice.|Это твой выбор.
+A2|word|daily|difference|разница|What's the difference between them?|В чём между ними разница?
+A2|word|daily|advice|совет (неисчисляемое)|Thanks for your advice.|Спасибо за совет.
+A2|word|daily|mistake|ошибка|Everyone makes mistakes.|Все совершают ошибки.
+A2|word|daily|habit|привычка|Reading is a good habit.|Чтение — хорошая привычка.
+A2|word|daily|purpose|цель, назначение|What's the purpose of this button?|Для чего эта кнопка?
+A2|word|daily|experience|опыт, впечатление|It was a great experience.|Это был отличный опыт.
+A2|word|daily|situation|ситуация|It's a difficult situation.|Это сложная ситуация.
+A2|word|daily|appointment|назначенная встреча, приём|I have a doctor's appointment.|У меня приём у врача.
+A2|word|daily|neighbour|сосед|My neighbour has a dog.|У моего соседа есть собака.
+A2|word|daily|entrance|вход|Meet me at the entrance.|Встретимся у входа.
+A2|word|daily|exit|выход|Where is the nearest exit?|Где ближайший выход?
+A2|word|daily|queue|очередь|We waited in a long queue.|Мы стояли в длинной очереди.
+A2|word|travel|journey|путь, поездка|It was a long journey.|Это была долгая поездка.
+A2|word|travel|trip|поездка|How was your trip?|Как прошла твоя поездка?
+A2|word|travel|destination|место назначения|What's your final destination?|Каково твоё конечное место назначения?
+A2|word|travel|departure|отправление, вылет|The departure time has changed.|Время отправления изменилось.
+A2|word|travel|arrival|прибытие|Check the arrival time.|Проверь время прибытия.
+A2|word|travel|delay|задержка|There's a delay because of the weather.|Из-за погоды задержка.
+A2|word|travel|cancel|отменять|They cancelled our flight.|Они отменили наш рейс.
+A2|word|travel|book|бронировать|I'd like to book a room.|Я хотел бы забронировать номер.
+A2|word|travel|luggage|багаж|Where can I leave my luggage?|Где я могу оставить багаж?
+A2|word|travel|suitcase|чемодан|My suitcase is heavy.|Мой чемодан тяжёлый.
+A2|word|travel|platform|платформа|The train leaves from platform three.|Поезд отправляется с третьей платформы.
+A2|word|travel|ticket|билет|I bought a return ticket.|Я купил билет туда и обратно.
+A2|word|travel|flight|рейс, перелёт|Our flight leaves at noon.|Наш рейс вылетает в полдень.
+A2|word|travel|gate|выход на посадку|Go to gate twelve.|Иди к выходу на посадку номер двенадцать.
+A2|word|travel|abroad|за рубежом|Have you ever been abroad?|Ты когда-нибудь был за границей?
+A2|word|travel|direction|направление|Which direction should we go?|В каком направлении нам идти?
+A2|word|travel|corner|угол|Turn left at the corner.|Поверни налево на углу.
+A2|word|travel|cross|пересекать|Cross the road carefully.|Переходи дорогу осторожно.
+A2|word|travel|straight|прямо|Go straight ahead.|Иди прямо.
+A2|word|travel|hire|нанимать; арендовать|We can hire a car.|Мы можем арендовать машину.
+A2|word|travel|rent|арендовать|They rent a flat in London.|Они арендуют квартиру в Лондоне.
+A2|word|travel|accommodation|жильё, размещение|We need to find accommodation.|Нам нужно найти жильё.
+A2|word|travel|reception|стойка регистрации|Ask at reception.|Спроси на стойке регистрации.
+A2|word|travel|view|вид|The room has a sea view.|Из номера вид на море.
+A2|word|travel|map|карта|Can you show me on the map?|Можешь показать мне на карте?
+A2|word|travel|guide|гид, путеводитель|Our guide spoke English.|Наш гид говорил по-английски.
+A2|word|travel|foreign|иностранный|I enjoy learning foreign languages.|Мне нравится учить иностранные языки.
+A2|word|travel|local|местный|Try the local food.|Попробуй местную еду.
+A2|word|travel|distance|расстояние|What's the distance to the station?|Какое расстояние до станции?
+A2|word|food|meal|приём пищи|Breakfast is my favourite meal.|Завтрак — мой любимый приём пищи.
+A2|word|food|dish|блюдо|What's your favourite dish?|Какое твоё любимое блюдо?
+A2|word|food|ingredient|ингредиент|We need three ingredients.|Нам нужны три ингредиента.
+A2|word|food|recipe|рецепт|This recipe is easy.|Этот рецепт простой.
+A2|word|food|taste|вкус; пробовать на вкус|This soup tastes great.|Этот суп очень вкусный.
+A2|word|food|sweet|сладкий|The cake is too sweet.|Торт слишком сладкий.
+A2|word|food|sour|кислый|These lemons are sour.|Эти лимоны кислые.
+A2|word|food|spicy|острый|Is this dish spicy?|Это блюдо острое?
+A2|word|food|fresh|свежий|We buy fresh vegetables.|Мы покупаем свежие овощи.
+A2|word|food|boil|варить, кипятить|Boil the water first.|Сначала вскипяти воду.
+A2|word|food|fry|жарить|Fry the onions for five minutes.|Жарь лук пять минут.
+A2|word|food|bake|печь, запекать|She likes to bake bread.|Ей нравится печь хлеб.
+A2|word|food|order|заказывать|I'd like to order a salad.|Я хотел бы заказать салат.
+A2|word|food|bill|счёт|Could we have the bill, please?|Можно нам счёт, пожалуйста?
+A2|word|food|tip|чаевые; совет|We left a tip for the waiter.|Мы оставили официанту чаевые.
+A2|word|food|hungry|голодный|I'm getting hungry.|Я начинаю хотеть есть.
+A2|word|food|thirsty|испытывающий жажду|Are you thirsty?|Ты хочешь пить?
+A2|word|food|portion|порция|That's a huge portion.|Это огромная порция.
+A2|word|money|price|цена|What's the price of this jacket?|Какова цена этой куртки?
+A2|word|money|cost|стоить, стоимость|How much does it cost?|Сколько это стоит?
+A2|word|money|cash|наличные|Can I pay in cash?|Могу я заплатить наличными?
+A2|word|money|change|сдача; менять|Keep the change.|Сдачи не надо.
+A2|word|money|receipt|чек|Can I have a receipt?|Можно мне чек?
+A2|word|money|discount|скидка|Is there a student discount?|Есть скидка для студентов?
+A2|word|money|cheap|дешёвый|This shop is quite cheap.|Этот магазин довольно дешёвый.
+A2|word|money|expensive|дорогой|It's too expensive for me.|Для меня это слишком дорого.
+A2|word|money|pay|платить|I'll pay by card.|Я заплачу картой.
+A2|word|money|earn|зарабатывать|She earns enough to live comfortably.|Она зарабатывает достаточно, чтобы жить комфортно.
+A2|word|money|owe|быть должным|I owe you ten euros.|Я должен тебе десять евро.
+A2|word|money|wallet|кошелёк|I left my wallet at home.|Я оставил кошелёк дома.
+A2|word|money|size|размер|Do you have this in my size?|У вас есть это моего размера?
+A2|word|money|fit|подходить по размеру|These jeans don't fit me.|Эти джинсы мне не подходят по размеру.
+A2|word|money|exchange|обменивать|Can I exchange this shirt?|Могу я обменять эту рубашку?
+A2|word|work|job|работа, должность|I'm looking for a new job.|Я ищу новую работу.
+A2|word|work|career|карьера|She wants a career in design.|Она хочет карьеру в дизайне.
+A2|word|work|colleague|коллега|I had lunch with a colleague.|Я пообедал с коллегой.
+A2|word|work|meeting|встреча, совещание|We have a meeting at ten.|У нас совещание в десять.
+A2|word|work|task|задача|I've finished the first task.|Я закончил первую задачу.
+A2|word|work|project|проект|We're working on a new project.|Мы работаем над новым проектом.
+A2|word|work|schedule|график, расписание|My schedule is full today.|Мой график сегодня заполнен.
+A2|word|work|deadline|крайний срок|The deadline is next Monday.|Крайний срок — следующий понедельник.
+A2|word|work|skill|навык|Communication is an important skill.|Общение — важный навык.
+A2|word|work|training|обучение, тренировка|The company offers training.|Компания предлагает обучение.
+A2|word|work|apply|подавать заявку|I'd like to apply for this job.|Я хотел бы подать заявку на эту работу.
+A2|word|work|interview|собеседование, интервью|I have an interview tomorrow.|У меня завтра собеседование.
+A2|word|work|manager|руководитель|Ask your manager for help.|Попроси руководителя о помощи.
+A2|word|work|customer|клиент, покупатель|The customer asked for a refund.|Покупатель попросил вернуть деньги.
+A2|word|work|service|услуга, обслуживание|The service was excellent.|Обслуживание было отличным.
+A2|word|work|team|команда|We work well as a team.|Мы хорошо работаем в команде.
+A2|word|work|report|отчёт|I need to write a report.|Мне нужно написать отчёт.
+A2|word|work|salary|зарплата|The salary is quite good.|Зарплата довольно хорошая.
+A2|word|work|office|офис|I'm in the office today.|Я сегодня в офисе.
+A2|word|work|contact|связываться; контакт|Contact me if you need help.|Свяжись со мной, если нужна помощь.
+A2|word|social|invite|приглашать|I'd like to invite you to dinner.|Я хотел бы пригласить тебя на ужин.
+A2|word|social|introduce|представлять, знакомить|Let me introduce my friend.|Позволь представить моего друга.
+A2|word|social|join|присоединяться|Would you like to join us?|Хочешь присоединиться к нам?
+A2|word|social|visit|посещать|We visited our friends.|Мы навестили друзей.
+A2|word|social|guest|гость|We're expecting three guests.|Мы ждём трёх гостей.
+A2|word|social|conversation|разговор|We had a long conversation.|У нас был долгий разговор.
+A2|word|social|friendly|дружелюбный|Everyone was very friendly.|Все были очень дружелюбны.
+A2|word|social|polite|вежливый|It's polite to say thank you.|Вежливо говорить спасибо.
+A2|word|social|rude|грубый|That sounded a bit rude.|Это прозвучало немного грубо.
+A2|word|social|honest|честный|Please be honest with me.|Пожалуйста, будь честен со мной.
+A2|word|social|kind|добрый|That was very kind of you.|Это было очень мило с твоей стороны.
+A2|word|social|funny|смешной|He's really funny.|Он очень смешной.
+A2|word|social|serious|серьёзный|Are you serious?|Ты серьёзно?
+A2|word|feelings|excited|взволнованный в хорошем смысле|I'm excited about the trip.|Я с нетерпением жду поездку.
+A2|word|feelings|worried|обеспокоенный|I'm worried about the exam.|Я переживаю из-за экзамена.
+A2|word|feelings|nervous|нервничающий|I feel nervous before interviews.|Я нервничаю перед собеседованиями.
+A2|word|feelings|upset|расстроенный|She looks upset.|Она выглядит расстроенной.
+A2|word|feelings|angry|злой|Why are you angry with me?|Почему ты на меня злишься?
+A2|word|feelings|afraid|испуганный, боящийся|I'm afraid of heights.|Я боюсь высоты.
+A2|word|feelings|bored|скучающий|I'm bored at home.|Мне скучно дома.
+A2|word|feelings|boring|скучный|The film was boring.|Фильм был скучный.
+A2|word|feelings|surprised|удивлённый|I was surprised by the news.|Я был удивлён новостью.
+A2|word|feelings|proud|гордый|I'm proud of you.|Я горжусь тобой.
+A2|word|feelings|glad|рад|I'm glad you're here.|Я рад, что ты здесь.
+A2|word|feelings|lonely|одинокий|He feels lonely sometimes.|Иногда он чувствует себя одиноким.
+A2|word|feelings|relaxed|расслабленный|I feel relaxed after a walk.|После прогулки я чувствую себя расслабленным.
+A2|word|feelings|tired|уставший|I'm too tired to cook.|Я слишком устал, чтобы готовить.
+A2|word|feelings|hope|надеяться; надежда|I hope you feel better soon.|Надеюсь, тебе скоро станет лучше.
+A2|word|health|ache|боль, болеть|My legs ache after running.|У меня болят ноги после бега.
+A2|word|health|pain|боль|I have a pain in my back.|У меня болит спина.
+A2|word|health|cough|кашель, кашлять|I've got a cough.|У меня кашель.
+A2|word|health|fever|высокая температура|He has a fever.|У него высокая температура.
+A2|word|health|medicine|лекарство|Take your medicine after breakfast.|Прими лекарство после завтрака.
+A2|word|health|rest|отдых, отдыхать|You need some rest.|Тебе нужно немного отдохнуть.
+A2|word|health|healthy|здоровый, полезный|We try to eat healthy food.|Мы стараемся есть здоровую пищу.
+A2|word|health|exercise|упражнение, тренироваться|I exercise three times a week.|Я тренируюсь три раза в неделю.
+A2|word|health|injury|травма|He has a knee injury.|У него травма колена.
+A2|word|health|recover|выздоравливать|She's recovering from a cold.|Она выздоравливает после простуды.
+A2|word|tech|device|устройство|Connect the device to Wi-Fi.|Подключи устройство к Wi-Fi.
+A2|word|tech|screen|экран|The screen is too bright.|Экран слишком яркий.
+A2|word|tech|charge|заряжать; плата|I need to charge my phone.|Мне нужно зарядить телефон.
+A2|word|tech|download|скачивать|Download the file first.|Сначала скачай файл.
+A2|word|tech|upload|загружать в интернет|Upload the photo here.|Загрузи фотографию сюда.
+A2|word|tech|password|пароль|I forgot my password.|Я забыл пароль.
+A2|word|tech|account|учётная запись|Create a new account.|Создай новую учётную запись.
+A2|word|tech|settings|настройки|Open the settings menu.|Открой меню настроек.
+A2|word|tech|connect|подключать, соединять|How do I connect to Wi-Fi?|Как подключиться к Wi-Fi?
+A2|word|tech|update|обновлять, обновление|You need to update the app.|Тебе нужно обновить приложение.
+B1|word|daily|achieve|достигать|She worked hard to achieve her goal.|Она усердно работала, чтобы достичь цели.
+B1|word|daily|manage|справляться, удаваться|I managed to finish on time.|Мне удалось закончить вовремя.
+B1|word|daily|require|требовать|This job requires experience.|Эта работа требует опыта.
+B1|word|daily|provide|предоставлять|The hotel provides free Wi-Fi.|Отель предоставляет бесплатный Wi-Fi.
+B1|word|daily|include|включать в себя|Does the price include breakfast?|В цену входит завтрак?
+B1|word|daily|increase|увеличивать(ся)|Prices are increasing.|Цены растут.
+B1|word|daily|reduce|сокращать, уменьшать|We need to reduce our costs.|Нам нужно сократить расходы.
+B1|word|daily|consider|рассматривать, обдумывать|I'm considering moving abroad.|Я подумываю о переезде за границу.
+B1|word|daily|depend|зависеть|It depends on the weather.|Это зависит от погоды.
+B1|word|daily|prevent|предотвращать|A helmet can prevent serious injuries.|Шлем может предотвратить серьёзные травмы.
+B1|word|daily|prepare|готовиться, готовить|I'm preparing for an exam.|Я готовлюсь к экзамену.
+B1|word|daily|imagine|представлять|Imagine living by the sea.|Представь жизнь у моря.
+B1|word|daily|recognise|узнавать|I didn't recognise him at first.|Сначала я его не узнал.
+B1|word|daily|remind|напоминать|Remind me to call her.|Напомни мне позвонить ей.
+B1|word|daily|mention|упоминать|She didn't mention the problem.|Она не упомянула проблему.
+B1|word|daily|describe|описывать|Can you describe what happened?|Можешь описать, что произошло?
+B1|word|daily|compare|сравнивать|Let's compare the two options.|Давай сравним два варианта.
+B1|word|daily|accept|принимать, соглашаться|He accepted the offer.|Он принял предложение.
+B1|word|daily|refuse|отказываться|She refused to answer.|Она отказалась отвечать.
+B1|word|daily|continue|продолжать|Let's continue after lunch.|Давай продолжим после обеда.
+B1|word|daily|interrupt|перебивать, прерывать|Sorry to interrupt you.|Извини, что перебиваю.
+B1|word|daily|complain|жаловаться|He complained about the noise.|Он пожаловался на шум.
+B1|word|daily|apologise|извиняться|I apologised for being late.|Я извинился за опоздание.
+B1|word|daily|support|поддерживать|My friends always support me.|Мои друзья всегда меня поддерживают.
+B1|word|daily|encourage|поощрять, ободрять|My teacher encouraged me to practise.|Мой учитель побуждал меня практиковаться.
+B1|word|daily|develop|развивать|I want to develop new skills.|Я хочу развить новые навыки.
+B1|word|daily|discover|обнаруживать, открывать|We discovered a lovely cafe.|Мы обнаружили прекрасное кафе.
+B1|word|daily|explore|исследовать|Let's explore the city on foot.|Давай исследуем город пешком.
+B1|word|daily|arrange|организовывать, договариваться|I'll arrange a meeting.|Я организую встречу.
+B1|word|daily|confirm|подтверждать|Please confirm your booking.|Подтверди бронирование, пожалуйста.
+B1|word|daily|handle|справляться, обращаться с|Can you handle this problem?|Ты можешь справиться с этой проблемой?
+B1|word|daily|solve|решать (проблему)|We need to solve this problem.|Нам нужно решить эту проблему.
+B1|word|daily|deal|иметь дело, справляться|I have to deal with complaints.|Мне приходится разбираться с жалобами.
+B1|word|daily|remind|напоминать|This song reminds me of home.|Эта песня напоминает мне о доме.
+B1|word|daily|wonder|интересоваться, задаваться вопросом|I wonder what she's doing.|Интересно, что она делает.
+B1|word|daily|assume|предполагать|I assumed you knew.|Я предполагал, что ты знаешь.
+B1|word|daily|suppose|предполагать|I suppose you're right.|Полагаю, ты прав.
+B1|word|daily|doubt|сомневаться|I doubt he'll come.|Сомневаюсь, что он придёт.
+B1|word|daily|regret|сожалеть|I regret saying that.|Я жалею, что сказал это.
+B1|word|daily|admit|признавать|He admitted making a mistake.|Он признал, что ошибся.
+B1|word|daily|recommend|рекомендовать|Can you recommend a good book?|Можешь порекомендовать хорошую книгу?
+B1|word|daily|opportunity|возможность|It's a great opportunity to learn.|Это отличная возможность учиться.
+B1|word|daily|advantage|преимущество|There are several advantages.|Есть несколько преимуществ.
+B1|word|daily|disadvantage|недостаток|The main disadvantage is the cost.|Главный недостаток — стоимость.
+B1|word|daily|decision|решение|It was a difficult decision.|Это было трудное решение.
+B1|word|daily|solution|решение проблемы|We found a simple solution.|Мы нашли простое решение.
+B1|word|daily|result|результат|I'm happy with the result.|Я доволен результатом.
+B1|word|daily|effort|усилие|It takes a lot of effort.|Это требует больших усилий.
+B1|word|daily|progress|прогресс|You're making good progress.|Ты делаешь хорошие успехи.
+B1|word|daily|challenge|сложная задача, вызов|Learning a language is a challenge.|Изучение языка — сложная задача.
+B1|word|daily|goal|цель|My goal is to speak fluently.|Моя цель — говорить бегло.
+B1|word|daily|relationship|отношения|They have a good relationship.|У них хорошие отношения.
+B1|word|daily|behaviour|поведение|His behaviour was strange.|Его поведение было странным.
+B1|word|daily|opinion|мнение|What's your opinion on this?|Каково твоё мнение об этом?
+B1|word|daily|attention|внимание|Pay attention to the details.|Обращай внимание на детали.
+B1|word|daily|knowledge|знания|She has a good knowledge of history.|Она хорошо знает историю.
+B1|word|daily|permission|разрешение|You need permission to enter.|Для входа нужно разрешение.
+B1|word|daily|responsibility|ответственность|It's my responsibility.|Это моя ответственность.
+B1|word|daily|environment|окружающая среда, окружение|We should protect the environment.|Нам следует защищать окружающую среду.
+B1|word|daily|condition|состояние, условие|The bike is in good condition.|Велосипед в хорошем состоянии.
+B1|word|daily|quality|качество|The quality is excellent.|Качество отличное.
+B1|word|daily|amount|количество|Use a small amount of oil.|Используй небольшое количество масла.
+B1|word|daily|average|средний, среднее|The average price is twenty euros.|Средняя цена — двадцать евро.
+B1|word|daily|likely|вероятный|It's likely to rain tomorrow.|Завтра, вероятно, будет дождь.
+B1|word|daily|unlikely|маловероятный|He's unlikely to change his mind.|Вряд ли он передумает.
+B1|word|daily|certain|уверенный, определённый|I'm certain I locked the door.|Я уверен, что запер дверь.
+B1|word|daily|particular|конкретный, особый|Are you looking for a particular book?|Ты ищешь какую-то конкретную книгу?
+B1|word|daily|suitable|подходящий|This course is suitable for beginners.|Этот курс подходит для начинающих.
+B1|word|daily|effective|эффективный|It's an effective way to learn.|Это эффективный способ учиться.
+B1|word|daily|reliable|надёжный|We need a reliable internet connection.|Нам нужно надёжное подключение к интернету.
+B1|word|daily|independent|независимый|She became more independent.|Она стала более независимой.
+B1|word|daily|responsible|ответственный|Who's responsible for this?|Кто за это отвечает?
+B1|word|daily|aware|осведомлённый|Are you aware of the risks?|Ты знаешь о рисках?
+B1|word|daily|familiar|знакомый|This place looks familiar.|Это место кажется знакомым.
+B1|word|daily|ordinary|обычный|It was an ordinary day.|Это был обычный день.
+B1|word|daily|actual|фактический, реальный|The actual cost was higher.|Фактическая стоимость была выше.
+B1|word|daily|current|текущий|What's your current address?|Каков твой текущий адрес?
+B1|word|daily|recent|недавний|Have you seen the recent changes?|Ты видел недавние изменения?
+B1|word|daily|previous|предыдущий|My previous job was different.|Моя предыдущая работа была другой.
+B1|word|daily|entire|целый, весь|I spent the entire day reading.|Я весь день провёл за чтением.
+B1|word|daily|separate|отдельный; разделять|We need separate rooms.|Нам нужны отдельные комнаты.
+B1|word|daily|eventually|в конце концов|Eventually, we found the right place.|В конце концов мы нашли нужное место.
+B1|word|daily|actually|на самом деле|Actually, I live nearby.|На самом деле я живу поблизости.
+B1|word|daily|obviously|очевидно|Obviously, we need more time.|Очевидно, нам нужно больше времени.
+B1|word|daily|recently|недавно|I've recently started running.|Я недавно начал бегать.
+B1|word|daily|nearly|почти|I've nearly finished.|Я почти закончил.
+B1|word|daily|hardly|едва, почти не|I can hardly hear you.|Я тебя едва слышу.
+B1|word|daily|rather|довольно; скорее|It's rather cold today.|Сегодня довольно холодно.
+B1|word|daily|otherwise|иначе|Hurry up, otherwise we'll be late.|Поторопись, иначе мы опоздаем.
+B1|word|daily|therefore|поэтому|The road was closed; therefore, we turned back.|Дорога была закрыта, поэтому мы повернули назад.
+B1|word|work|requirement|требование|English is a key requirement.|Английский — ключевое требование.
+B1|word|work|achieve|добиваться|We achieved our sales target.|Мы достигли цели по продажам.
+B1|word|work|performance|результативность, выступление|Her performance has improved.|Её результаты улучшились.
+B1|word|work|feedback|обратная связь|Thanks for your feedback.|Спасибо за обратную связь.
+B1|word|work|experience|профессиональный опыт|Do you have any relevant experience?|У тебя есть подходящий опыт?
+B1|word|work|attend|посещать, присутствовать|I need to attend a meeting.|Мне нужно присутствовать на совещании.
+B1|word|work|organise|организовывать|Who organised the event?|Кто организовал мероприятие?
+B1|word|work|deliver|доставлять; выполнять|We deliver orders every day.|Мы доставляем заказы каждый день.
+B1|word|work|request|запрос, просить|I've sent a request for information.|Я отправил запрос информации.
+B1|word|work|respond|отвечать, реагировать|Please respond by Friday.|Ответь, пожалуйста, до пятницы.
+B1|word|work|discuss|обсуждать|Let's discuss the problem tomorrow.|Давай обсудим проблему завтра.
+B1|word|work|negotiate|вести переговоры|They negotiated a better price.|Они договорились о лучшей цене.
+B1|word|work|hire|нанимать|The company is hiring new staff.|Компания нанимает новых сотрудников.
+B1|word|work|quit|увольняться, бросать|He decided to quit his job.|Он решил уволиться.
+B1|word|work|promote|повышать в должности|She was promoted last month.|Её повысили в прошлом месяце.
+B1|word|work|income|доход|His income has increased.|Его доход вырос.
+B1|word|money|budget|бюджет|We're travelling on a tight budget.|Мы путешествуем с ограниченным бюджетом.
+B1|word|money|refund|возврат денег|I'd like a refund, please.|Я хотел бы вернуть деньги, пожалуйста.
+B1|word|money|purchase|покупка, приобретать|Keep the receipt for your purchase.|Сохрани чек на покупку.
+B1|word|money|value|ценность, стоимость|It's good value for money.|Это хорошее соотношение цены и качества.
+B1|word|money|fee|сбор, плата|Is there an extra fee?|Есть дополнительная плата?
+B1|word|money|worth|стоящий, иметь ценность|The museum is worth visiting.|Музей стоит посетить.
+B1|word|money|debt|долг|He's trying to pay off his debt.|Он пытается выплатить долг.
+B1|word|social|trust|доверять, доверие|I trust her completely.|Я полностью ей доверяю.
+B1|word|social|respect|уважать, уважение|We respect each other's opinions.|Мы уважаем мнения друг друга.
+B1|word|social|argue|спорить|They often argue about money.|Они часто спорят о деньгах.
+B1|word|social|forgive|прощать|Can you forgive me?|Можешь меня простить?
+B1|word|social|impress|впечатлять|He wanted to impress his friends.|Он хотел впечатлить друзей.
+B1|word|social|interrupt|перебивать|Don't interrupt people when they speak.|Не перебивай людей, когда они говорят.
+B1|word|social|relationship|отношения|A good relationship needs trust.|Хорошие отношения требуют доверия.
+B1|word|feelings|confident|уверенный в себе|I feel more confident speaking English.|Я чувствую себя увереннее, говоря по-английски.
+B1|word|feelings|embarrassed|смущённый|I felt embarrassed about my mistake.|Мне было неловко из-за ошибки.
+B1|word|feelings|disappointed|разочарованный|I'm disappointed with the result.|Я разочарован результатом.
+B1|word|feelings|annoyed|раздражённый|She was annoyed by the noise.|Её раздражал шум.
+B1|word|feelings|relieved|испытывающий облегчение|I was relieved to hear the news.|Я испытал облегчение, услышав новость.
+B1|word|feelings|curious|любопытный|I'm curious about how it works.|Мне любопытно, как это работает.
+B1|word|feelings|grateful|благодарный|I'm grateful for your help.|Я благодарен за твою помощь.
+B1|word|feelings|jealous|ревнивый, завистливый|He was jealous of her success.|Он завидовал её успеху.
+B1|word|feelings|patient|терпеливый|Be patient with yourself.|Будь терпелив к себе.
+B1|word|feelings|satisfied|довольный, удовлетворённый|Are you satisfied with the service?|Ты доволен обслуживанием?
+B1|word|tech|privacy|конфиденциальность|I care about my privacy.|Мне важна моя конфиденциальность.
+B1|word|tech|access|доступ|I don't have access to that file.|У меня нет доступа к этому файлу.
+B1|word|tech|feature|функция, особенность|The app has a useful new feature.|В приложении есть новая полезная функция.
+B1|word|tech|storage|хранилище, память|My phone is running out of storage.|В телефоне заканчивается память.
+B1|word|tech|backup|резервная копия|Make a backup of your files.|Сделай резервную копию файлов.
+B1|word|tech|install|устанавливать|I installed a new app.|Я установил новое приложение.
+B1|word|tech|crash|аварийно завершаться|The app crashed twice today.|Приложение сегодня дважды вылетело.
+B1|word|tech|search|искать, поиск|Search for the word online.|Поищи слово в интернете.
+B1|word|travel|route|маршрут|Which route should we take?|Какой маршрут нам выбрать?
+B1|word|travel|reservation|бронирование|I'd like to confirm my reservation.|Я хотел бы подтвердить бронирование.
+B1|word|travel|transfer|пересадка, перевод|We have a transfer in Paris.|У нас пересадка в Париже.
+B1|word|travel|insurance|страховка|Do you have travel insurance?|У тебя есть туристическая страховка?
+B1|word|travel|explore|исследовать|We spent the day exploring the old town.|Мы весь день исследовали старый город.
+B1|word|travel|landmark|достопримечательность, ориентир|The tower is a famous landmark.|Башня — известная достопримечательность.
+B1|word|health|symptom|симптом|What are your symptoms?|Какие у тебя симптомы?
+B1|word|health|treatment|лечение|The treatment helped a lot.|Лечение очень помогло.
+B1|word|health|appointment|приём, назначенная встреча|I need to reschedule my appointment.|Мне нужно перенести приём.
+B1|word|health|avoid|избегать|Avoid lifting heavy objects.|Избегай подъёма тяжёлых предметов.
+B1|word|health|exhausted|измотанный|I was exhausted after work.|Я был измучен после работы.
+B2|word|daily|accomplish|выполнять, достигать|We accomplished more than expected.|Мы добились большего, чем ожидали.
+B2|word|daily|acknowledge|признавать, подтверждать|She acknowledged the mistake.|Она признала ошибку.
+B2|word|daily|adapt|приспосабливаться|It takes time to adapt to a new culture.|Нужно время, чтобы привыкнуть к новой культуре.
+B2|word|daily|approach|подход; приближаться|Let's try a different approach.|Давай попробуем другой подход.
+B2|word|daily|assess|оценивать|We need to assess the situation.|Нам нужно оценить ситуацию.
+B2|word|daily|benefit|польза, извлекать пользу|Everyone can benefit from practice.|Каждый может извлечь пользу из практики.
+B2|word|daily|contribute|вносить вклад|Everyone contributed to the discussion.|Каждый внёс вклад в обсуждение.
+B2|word|daily|convince|убеждать|She convinced me to try it.|Она убедила меня попробовать.
+B2|word|daily|cope|справляться|How do you cope with stress?|Как ты справляешься со стрессом?
+B2|word|daily|determine|определять|We need to determine the cause.|Нам нужно определить причину.
+B2|word|daily|emphasise|подчёркивать|I'd like to emphasise one point.|Я хотел бы подчеркнуть один момент.
+B2|word|daily|enable|давать возможность|The app enables offline learning.|Приложение позволяет учиться офлайн.
+B2|word|daily|ensure|обеспечивать, гарантировать|Check the details to ensure accuracy.|Проверь детали, чтобы обеспечить точность.
+B2|word|daily|establish|устанавливать, учреждать|We established a clear routine.|Мы установили чёткий распорядок.
+B2|word|daily|evaluate|оценивать|We evaluated the results.|Мы оценили результаты.
+B2|word|daily|maintain|поддерживать, сохранять|It's hard to maintain a routine.|Трудно поддерживать распорядок.
+B2|word|daily|overcome|преодолевать|She overcame her fear of speaking.|Она преодолела страх говорить.
+B2|word|daily|participate|участвовать|Everyone can participate in the event.|Все могут участвовать в мероприятии.
+B2|word|daily|persuade|уговаривать, убеждать|He persuaded me to stay.|Он уговорил меня остаться.
+B2|word|daily|predict|предсказывать|It's hard to predict the result.|Трудно предсказать результат.
+B2|word|daily|prioritise|расставлять приоритеты|Prioritise the most important tasks.|Отдай приоритет самым важным задачам.
+B2|word|daily|recommendation|рекомендация|Thanks for the recommendation.|Спасибо за рекомендацию.
+B2|word|daily|relevant|относящийся к делу|Please include relevant details.|Пожалуйста, включи относящиеся к делу детали.
+B2|word|daily|significant|значительный|There was a significant improvement.|Произошло значительное улучшение.
+B2|word|daily|efficient|эффективный, экономичный|We need a more efficient system.|Нам нужна более эффективная система.
+B2|word|daily|flexible|гибкий|My working hours are flexible.|У меня гибкий рабочий график.
+B2|word|daily|accurate|точный|Is this information accurate?|Эта информация точная?
+B2|word|daily|appropriate|уместный, подходящий|Choose an appropriate response.|Выбери уместный ответ.
+B2|word|daily|reasonable|разумный, обоснованный|That seems like a reasonable price.|Это кажется разумной ценой.
+B2|word|daily|essential|необходимый, важнейший|Sleep is essential for health.|Сон необходим для здоровья.
+B2|word|daily|gradually|постепенно|My English is gradually improving.|Мой английский постепенно улучшается.
+B2|word|daily|occasionally|изредка|I occasionally work at weekends.|Я изредка работаю по выходным.
+B2|word|daily|apparently|по-видимому|Apparently, the train is delayed.|По-видимому, поезд задерживается.
+B2|word|daily|nevertheless|тем не менее|It was difficult; nevertheless, we succeeded.|Это было трудно, тем не менее мы справились.
+B2|word|daily|consequence|последствие|Think about the consequences.|Подумай о последствиях.
+B2|word|daily|circumstance|обстоятельство|The circumstances have changed.|Обстоятельства изменились.
+B2|word|daily|evidence|доказательства, свидетельства|There is no evidence for that claim.|Нет доказательств этого утверждения.
+B2|word|daily|impact|влияние, воздействие|Small changes can have a big impact.|Небольшие изменения могут сильно повлиять.
+B2|word|daily|perspective|точка зрения|Try to see it from her perspective.|Попробуй посмотреть на это с её точки зрения.
+B2|word|daily|awareness|осведомлённость|The campaign raised awareness.|Кампания повысила осведомлённость.
+B2|word|daily|commitment|обязательство, преданность|Learning requires commitment.|Учёба требует самоотдачи.
+B2|word|daily|confidence|уверенность|Practice builds confidence.|Практика укрепляет уверенность.
+B2|word|work|allocate|распределять, выделять|We allocated more time to testing.|Мы выделили больше времени на тестирование.
+B2|word|work|implement|внедрять, реализовывать|We implemented the new system.|Мы внедрили новую систему.
+B2|word|work|coordinate|координировать|She coordinates the team.|Она координирует команду.
+B2|word|work|collaborate|сотрудничать|We collaborate with other teams.|Мы сотрудничаем с другими командами.
+B2|word|work|resolve|решать, разрешать|We resolved the issue quickly.|Мы быстро решили проблему.
+B2|word|work|clarify|уточнять, прояснять|Could you clarify your request?|Не мог бы ты уточнить свой запрос?
+B2|word|work|outcome|исход, результат|We're pleased with the outcome.|Мы довольны результатом.
+B2|word|work|strategy|стратегия|We need a clear strategy.|Нам нужна чёткая стратегия.
+B2|word|money|expense|расход|Travel is our biggest expense.|Поездки — наша самая большая статья расходов.
+B2|word|money|investment|инвестиция|Education is an investment in your future.|Образование — инвестиция в твоё будущее.
+B2|word|social|misunderstanding|недопонимание|It was just a misunderstanding.|Это было просто недопонимание.
+B2|word|social|assumption|предположение|Don't make assumptions about people.|Не делай предположений о людях.
+B2|word|feelings|overwhelmed|перегруженный, подавленный|I feel overwhelmed by all these tasks.|Я чувствую себя перегруженным всеми этими задачами.
+B2|word|feelings|frustrated|раздосадованный|I'm frustrated with my slow progress.|Я расстроен из-за медленного прогресса.
+B2|word|feelings|determined|решительно настроенный|I'm determined to improve.|Я твёрдо намерен стать лучше.
+B2|word|feelings|anxious|тревожный|She felt anxious before the exam.|Она тревожилась перед экзаменом.
+A2|expression|social|It depends|это зависит от обстоятельств|A: Are you coming tonight? B: It depends on my work.|А: Ты придёшь вечером? Б: Это зависит от работы.
+A2|expression|social|Never mind|ничего, неважно|A: I forgot your book. B: Never mind, bring it tomorrow.|А: Я забыл твою книгу. Б: Ничего, принеси завтра.
+A2|expression|social|No worries|не переживай, без проблем|A: Sorry I'm late. B: No worries.|А: Извини за опоздание. Б: Не переживай.
+A2|expression|social|Take your time|не торопись|A: I need a minute. B: Take your time.|А: Мне нужна минутка. Б: Не торопись.
+A2|expression|social|That makes sense|это логично, понятно|A: I left early to avoid traffic. B: That makes sense.|А: Я выехал рано, чтобы избежать пробок. Б: Логично.
+A2|expression|social|Of course|конечно|A: Can I sit here? B: Of course.|А: Могу я здесь сесть? Б: Конечно.
+A2|expression|social|Not really|не особо, не совсем|A: Do you like horror films? B: Not really.|А: Ты любишь фильмы ужасов? Б: Не особо.
+A2|expression|social|I don't mind|я не против|A: Shall we sit outside? B: I don't mind.|А: Сядем на улице? Б: Я не против.
+A2|expression|social|It's up to you|тебе решать|A: Which film should we watch? B: It's up to you.|А: Какой фильм посмотрим? Б: Тебе решать.
+A2|expression|social|Let me know|дай мне знать|A: I'm not sure when I'll arrive. B: Let me know.|А: Не уверен, когда приеду. Б: Дай знать.
+A2|expression|social|Sounds good|звучит хорошо, договорились|A: Let's meet at eight. B: Sounds good.|А: Встретимся в восемь. Б: Договорились.
+A2|expression|social|Are you sure?|ты уверен?|A: I'll pay for dinner. B: Are you sure?|А: Я заплачу за ужин. Б: Ты уверен?
+A2|expression|social|I'm not sure|я не уверен|A: Is he at home? B: I'm not sure.|А: Он дома? Б: Не уверен.
+A2|expression|social|What do you mean?|что ты имеешь в виду?|A: We have a small problem. B: What do you mean?|А: У нас небольшая проблема. Б: Что ты имеешь в виду?
+A2|expression|social|How come?|как так?, почему?|A: I'm not going. B: How come?|А: Я не пойду. Б: Почему?
+A2|expression|social|Good to know|полезно знать|A: The shop closes at nine. B: Good to know.|А: Магазин закрывается в девять. Б: Полезно знать.
+A2|expression|social|Here you go|вот, держи|A: Could I have a menu? B: Here you go.|А: Можно меню? Б: Вот, держите.
+A2|expression|social|After you|после вас|A: Shall I open the door? B: After you.|А: Открыть дверь? Б: После вас.
+A2|expression|social|Help yourself|угощайся|A: Can I have some cake? B: Help yourself.|А: Можно кусочек торта? Б: Угощайся.
+A2|expression|social|Make yourself at home|чувствуй себя как дома|A: Thanks for inviting me. B: Make yourself at home.|А: Спасибо за приглашение. Б: Чувствуй себя как дома.
+A2|expression|social|Long time no see|давно не виделись|A: Hey, Anna! Long time no see! B: Great to see you!|А: Привет, Анна! Давно не виделись! Б: Рада видеть тебя!
+A2|expression|social|How's it going?|как дела?|A: How's it going? B: Pretty good, thanks.|А: Как дела? Б: Довольно хорошо, спасибо.
+A2|expression|social|See you around|ещё увидимся|A: I've got to go. B: See you around.|А: Мне пора. Б: Ещё увидимся.
+A2|expression|social|Take care|береги себя, пока|A: See you next week. B: Take care!|А: Увидимся на следующей неделе. Б: Береги себя!
+A2|expression|social|Have a good one|хорошего дня|A: Thanks for your help. B: Have a good one!|А: Спасибо за помощь. Б: Хорошего дня!
+A2|expression|daily|In a minute|через минуту|A: Are you ready? B: In a minute.|А: Ты готов? Б: Через минуту.
+A2|expression|daily|Right away|сразу же|A: Could you send me the file? B: Right away.|А: Можешь прислать файл? Б: Сейчас же.
+A2|expression|daily|So far|пока что, до сих пор|A: How's the course? B: So far, so good.|А: Как курс? Б: Пока всё хорошо.
+A2|expression|daily|At the moment|в данный момент|I'm busy at the moment. Can I call you later?|Я сейчас занят. Могу перезвонить позже?
+A2|expression|daily|By the way|кстати|By the way, have you seen my keys?|Кстати, ты не видел мои ключи?
+A2|expression|travel|I'm looking for|я ищу|I'm looking for the train station.|Я ищу железнодорожную станцию.
+A2|expression|travel|Could you help me?|не могли бы вы мне помочь?|Could you help me? I'm lost.|Не могли бы вы мне помочь? Я заблудился.
+A2|expression|travel|How long does it take?|сколько времени это занимает?|How long does it take to get to the airport?|Сколько времени занимает дорога до аэропорта?
+A2|expression|food|I'd like|я хотел бы|I'd like a cup of coffee, please.|Я хотел бы чашку кофе, пожалуйста.
+A2|expression|food|For here or to go?|здесь или с собой?|A: One coffee, please. B: For here or to go?|А: Один кофе, пожалуйста. Б: Здесь или с собой?
+B1|expression|social|Fair enough|справедливо, понимаю|A: I can't come; I've got work. B: Fair enough.|А: Не могу прийти, у меня работа. Б: Понимаю.
+B1|expression|social|I see your point|понимаю твою точку зрения|A: It's too expensive. B: I see your point.|А: Это слишком дорого. Б: Понимаю твою точку зрения.
+B1|expression|social|I'm afraid so|боюсь, что да|A: Is the meeting cancelled? B: I'm afraid so.|А: Встреча отменена? Б: Боюсь, что да.
+B1|expression|social|I'm afraid not|боюсь, что нет|A: Are there any tickets left? B: I'm afraid not.|А: Остались билеты? Б: Боюсь, что нет.
+B1|expression|social|As far as I know|насколько я знаю|As far as I know, she's still in London.|Насколько я знаю, она всё ещё в Лондоне.
+B1|expression|social|To be honest|честно говоря|To be honest, I didn't enjoy the film.|Честно говоря, фильм мне не понравился.
+B1|expression|social|Don't get me wrong|не пойми меня неправильно|Don't get me wrong, I like the idea, but it's expensive.|Не пойми меня неправильно: идея мне нравится, но это дорого.
+B1|expression|social|My point is|я хочу сказать, что|My point is that we need more time.|Я хочу сказать, что нам нужно больше времени.
+B1|expression|social|What a shame|как жаль|A: We missed the concert. B: What a shame!|А: Мы пропустили концерт. Б: Как жаль!
+B1|expression|social|That's a relief|какое облегчение|A: I found your passport. B: That's a relief!|А: Я нашёл твой паспорт. Б: Какое облегчение!
+B1|expression|social|You never know|никогда не знаешь|Apply for the job. You never know!|Подай заявку на работу. Кто знает!
+B1|expression|social|I couldn't agree more|полностью согласен|A: We need more parks. B: I couldn't agree more.|А: Нам нужно больше парков. Б: Полностью согласен.
+B1|expression|social|Let's keep in touch|давай оставаться на связи|It was lovely meeting you. Let's keep in touch.|Было приятно познакомиться. Давай оставаться на связи.
+B1|expression|daily|Make up your mind|определиться, принять решение|I can't make up my mind about which laptop to buy.|Я никак не могу решить, какой ноутбук купить.
+B1|expression|daily|Change your mind|передумать|Let me know if you change your mind.|Дай знать, если передумаешь.
+B1|expression|daily|It's worth a try|стоит попробовать|A: Do you think it'll work? B: It's worth a try.|А: Думаешь, получится? Б: Стоит попробовать.
+B1|expression|daily|Just in case|на всякий случай|Take an umbrella just in case.|Возьми зонтик на всякий случай.
+B1|expression|daily|In the meantime|тем временем|Dinner will be ready soon. In the meantime, have a drink.|Ужин скоро будет готов. А пока выпей что-нибудь.
+B1|expression|daily|From time to time|время от времени|I go running from time to time.|Я время от времени бегаю.
+B1|expression|daily|At least|по крайней мере|At least we tried.|По крайней мере, мы попытались.
+B1|expression|daily|On purpose|нарочно|I didn't do it on purpose.|Я сделал это не нарочно.
+B1|expression|daily|By accident|случайно|I deleted the file by accident.|Я случайно удалил файл.
+B1|expression|daily|In advance|заранее|You should book tickets in advance.|Билеты стоит бронировать заранее.
+B1|expression|daily|All of a sudden|внезапно|All of a sudden, it started raining.|Внезапно пошёл дождь.
+B1|expression|work|I'll get back to you|я свяжусь с тобой позже|I'll check the details and get back to you.|Я проверю детали и свяжусь с тобой позже.
+B1|expression|work|Keep me posted|держи меня в курсе|Keep me posted on the project.|Держи меня в курсе проекта.
+B2|expression|social|It's not a big deal|это не страшно, не так важно|A: Sorry about the mistake. B: It's not a big deal.|А: Извини за ошибку. Б: Ничего страшного.
+B2|expression|social|That being said|при этом, тем не менее|It's a good idea. That being said, we need more time.|Это хорошая идея. При этом нам нужно больше времени.
+B2|expression|social|For what it's worth|если моё мнение что-то значит|For what it's worth, I think you did well.|Если моё мнение что-то значит, думаю, ты хорошо справился.
+B2|expression|daily|Easier said than done|легче сказать, чем сделать|A: Just stop worrying. B: Easier said than done.|А: Просто перестань переживать. Б: Легче сказать, чем сделать.
+B2|expression|daily|In the long run|в долгосрочной перспективе|It will save you money in the long run.|В долгосрочной перспективе это сэкономит тебе деньги.
+B2|expression|work|Let's get straight to the point|давай сразу к делу|We only have ten minutes. Let's get straight to the point.|У нас всего десять минут. Давай сразу к делу.
+A2|phrasal|daily|get up|вставать|I get up at seven every morning.|Я встаю в семь каждое утро.
+A2|phrasal|daily|wake up|просыпаться|I usually wake up early.|Я обычно просыпаюсь рано.
+A2|phrasal|daily|turn on|включать|Can you turn on the light?|Можешь включить свет?
+A2|phrasal|daily|turn off|выключать|Don't forget to turn off the oven.|Не забудь выключить духовку.
+A2|phrasal|daily|put on|надевать|Put on your coat. It's cold.|Надень пальто. Холодно.
+A2|phrasal|daily|take off|снимать; взлетать|Take off your shoes, please.|Сними обувь, пожалуйста.
+A2|phrasal|daily|pick up|подбирать, забирать|I'll pick you up at six.|Я заберу тебя в шесть.
+A2|phrasal|daily|look for|искать|I'm looking for my glasses.|Я ищу очки.
+A2|phrasal|daily|look after|присматривать за|Can you look after my cat?|Можешь присмотреть за моим котом?
+A2|phrasal|daily|find out|выяснять|Let's find out what happened.|Давай выясним, что произошло.
+A2|phrasal|daily|give up|сдаваться, бросать|Don't give up on your dream.|Не отказывайся от своей мечты.
+A2|phrasal|daily|come back|возвращаться|When will you come back?|Когда ты вернёшься?
+A2|phrasal|daily|go out|выходить, идти развлекаться|Let's go out tonight.|Давай куда-нибудь сходим вечером.
+A2|phrasal|daily|stay in|оставаться дома|I think I'll stay in tonight.|Думаю, я сегодня останусь дома.
+A2|phrasal|daily|hurry up|торопиться|Hurry up! We'll miss the bus.|Поторопись! Мы опоздаем на автобус.
+A2|phrasal|daily|sit down|садиться|Please sit down.|Пожалуйста, садись.
+A2|phrasal|daily|stand up|вставать|Everyone stood up when she entered.|Все встали, когда она вошла.
+A2|phrasal|daily|clean up|убирать, приводить в порядок|Let's clean up the kitchen.|Давай уберём кухню.
+A2|phrasal|travel|get on|садиться в транспорт|Get on the bus here.|Садись в автобус здесь.
+A2|phrasal|travel|get off|выходить из транспорта|We get off at the next stop.|Мы выходим на следующей остановке.
+A2|phrasal|travel|check in|регистрироваться|We need to check in at the hotel.|Нам нужно зарегистрироваться в отеле.
+A2|phrasal|travel|check out|выезжать из отеля|What time do we check out?|Во сколько мы выезжаем из отеля?
+A2|phrasal|social|hang out|проводить время вместе|We hang out at weekends.|Мы проводим время вместе по выходным.
+B1|phrasal|daily|figure out|разобраться, понять|I can't figure out how this works.|Я не могу разобраться, как это работает.
+B1|phrasal|daily|run out of|исчерпать запас|We've run out of milk.|У нас закончилось молоко.
+B1|phrasal|daily|put off|откладывать|Don't put off your homework.|Не откладывай домашнее задание.
+B1|phrasal|daily|carry on|продолжать|Carry on with your work.|Продолжай работу.
+B1|phrasal|daily|come across|случайно натолкнуться|I came across an interesting article.|Я случайно наткнулся на интересную статью.
+B1|phrasal|daily|come up with|придумывать|We need to come up with a solution.|Нам нужно придумать решение.
+B1|phrasal|daily|sort out|улаживать, разбираться|I'll sort out the problem tomorrow.|Я разберусь с проблемой завтра.
+B1|phrasal|daily|work out|тренироваться; получаться|I work out three times a week.|Я тренируюсь три раза в неделю.
+B1|phrasal|daily|turn out|оказываться|It turned out to be easy.|Оказалось, что это легко.
+B1|phrasal|daily|end up|в итоге оказаться|We ended up staying at home.|В итоге мы остались дома.
+B1|phrasal|daily|set up|настраивать, организовывать|Can you help me set up my phone?|Можешь помочь настроить мой телефон?
+B1|phrasal|daily|break down|ломаться|Our car broke down on the way.|Наша машина сломалась по дороге.
+B1|phrasal|daily|cut down on|сокращать потребление|I'm trying to cut down on sugar.|Я стараюсь есть меньше сахара.
+B1|phrasal|daily|get rid of|избавляться от|I need to get rid of these old clothes.|Мне нужно избавиться от этой старой одежды.
+B1|phrasal|daily|look forward to|ждать с нетерпением|I'm looking forward to seeing you.|Я с нетерпением жду встречи с тобой.
+B1|phrasal|daily|look up|искать информацию|Look up the word in a dictionary.|Посмотри слово в словаре.
+B1|phrasal|daily|get used to|привыкать к|I'm getting used to waking up early.|Я привыкаю рано вставать.
+B1|phrasal|social|get along with|ладить с|I get along with my colleagues.|Я лажу с коллегами.
+B1|phrasal|social|catch up|наверстать, пообщаться|Let's catch up over coffee.|Давай встретимся за кофе и пообщаемся.
+B1|phrasal|social|bring up|поднимать тему|She brought up an interesting point.|Она подняла интересный вопрос.
+B1|phrasal|social|turn down|отказываться, отклонять|He turned down the invitation.|Он отклонил приглашение.
+B1|phrasal|work|take over|перенимать управление|She took over the project.|Она взяла на себя руководство проектом.
+B1|phrasal|work|hand in|сдавать|Hand in your report by Friday.|Сдай отчёт до пятницы.
+B1|phrasal|work|fill in|заполнять|Please fill in this form.|Заполни этот бланк, пожалуйста.
+B1|phrasal|work|call off|отменять|They called off the meeting.|Они отменили встречу.
+B2|phrasal|daily|put up with|мириться, терпеть|I can't put up with this noise.|Я не могу терпеть этот шум.
+B2|phrasal|daily|get around to|наконец найти время на|I finally got around to cleaning my room.|Я наконец нашёл время убрать комнату.
+B2|phrasal|daily|make up for|компенсировать|I'll make up for the lost time.|Я наверстаю упущенное время.
+B2|phrasal|daily|rule out|исключать возможность|We can't rule out that possibility.|Мы не можем исключить эту возможность.
+B2|phrasal|work|follow up|уточнять после первого контакта|I'll follow up with an email tomorrow.|Я завтра дополнительно напишу по электронной почте.
+B2|phrasal|work|carry out|выполнять, проводить|They carried out a survey.|Они провели опрос.
+B2|phrasal|work|point out|указывать, обращать внимание|She pointed out a mistake in the report.|Она указала на ошибку в отчёте.
+A2|collocation|daily|make a mistake|совершать ошибку|Don't be afraid to make a mistake.|Не бойся совершить ошибку.
+A2|collocation|daily|take a break|сделать перерыв|Let's take a break.|Давай сделаем перерыв.
+A2|collocation|daily|do homework|делать домашнее задание|I do homework after dinner.|Я делаю домашнее задание после ужина.
+A2|collocation|daily|make a decision|принять решение|We need to make a decision today.|Нам нужно принять решение сегодня.
+A2|collocation|daily|have a look|взглянуть|Can I have a look at your notes?|Можно взглянуть на твои записи?
+A2|collocation|daily|take a shower|принимать душ|I take a shower every morning.|Я принимаю душ каждое утро.
+A2|collocation|daily|make a phone call|позвонить|I need to make a phone call.|Мне нужно позвонить.
+A2|collocation|daily|pay attention|обращать внимание|Pay attention to the pronunciation.|Обращай внимание на произношение.
+A2|collocation|daily|tell the truth|говорить правду|Please tell the truth.|Пожалуйста, скажи правду.
+A2|collocation|daily|tell a lie|солгать|He told a lie about his age.|Он солгал о своём возрасте.
+A2|collocation|daily|make friends|заводить друзей|It's easy to make friends here.|Здесь легко заводить друзей.
+A2|collocation|daily|catch a cold|простудиться|I caught a cold last week.|Я простудился на прошлой неделе.
+A2|collocation|daily|spend time|проводить время|I spend time with my family.|Я провожу время с семьёй.
+A2|collocation|daily|save money|копить, экономить деньги|I'm saving money for a trip.|Я коплю деньги на поездку.
+A2|collocation|daily|take notes|делать заметки|Take notes during the lesson.|Делай заметки во время урока.
+A2|collocation|daily|have fun|веселиться|Have fun at the party!|Повеселись на вечеринке!
+A2|collocation|daily|heavy rain|сильный дождь|We stayed home because of heavy rain.|Мы остались дома из-за сильного дождя.
+A2|collocation|daily|strong coffee|крепкий кофе|I like strong coffee.|Я люблю крепкий кофе.
+A2|collocation|daily|free time|свободное время|What do you do in your free time?|Что ты делаешь в свободное время?
+A2|collocation|daily|take a chance|рискнуть, воспользоваться шансом|Sometimes you need to take a chance.|Иногда нужно рискнуть.
+A2|collocation|travel|miss a flight|опоздать на рейс|We almost missed our flight.|Мы чуть не опоздали на рейс.
+A2|collocation|travel|book a room|забронировать номер|I'd like to book a room for two nights.|Я хотел бы забронировать номер на две ночи.
+A2|collocation|travel|catch a bus|сесть на автобус, успеть на автобус|I need to catch a bus at eight.|Мне нужно сесть на автобус в восемь.
+A2|collocation|food|have breakfast|завтракать|I usually have breakfast at home.|Я обычно завтракаю дома.
+B1|collocation|daily|make progress|добиваться прогресса|You're making progress every day.|Ты делаешь успехи каждый день.
+B1|collocation|daily|make an effort|прилагать усилия|Make an effort to speak English daily.|Старайся говорить по-английски каждый день.
+B1|collocation|daily|take responsibility|брать ответственность|You need to take responsibility for your actions.|Тебе нужно отвечать за свои поступки.
+B1|collocation|daily|take advantage of|воспользоваться|Take advantage of this opportunity.|Воспользуйся этой возможностью.
+B1|collocation|daily|keep a promise|сдерживать обещание|She always keeps her promises.|Она всегда сдерживает обещания.
+B1|collocation|daily|break a promise|нарушать обещание|I don't want to break my promise.|Я не хочу нарушать обещание.
+B1|collocation|daily|reach a goal|достичь цели|Small steps help you reach your goal.|Маленькие шаги помогают достичь цели.
+B1|collocation|daily|lose weight|сбросить вес|He wants to lose weight.|Он хочет сбросить вес.
+B1|collocation|daily|gain experience|набираться опыта|I want to gain experience in design.|Я хочу набраться опыта в дизайне.
+B1|collocation|daily|face a challenge|столкнуться с трудностью|We face a new challenge every day.|Мы каждый день сталкиваемся с новой трудностью.
+B1|collocation|daily|meet expectations|соответствовать ожиданиям|The hotel met our expectations.|Отель оправдал наши ожидания.
+B1|collocation|daily|raise awareness|повышать осведомлённость|The campaign aims to raise awareness.|Кампания призвана повысить осведомлённость.
+B1|collocation|work|meet a deadline|уложиться в срок|We worked hard to meet the deadline.|Мы усердно работали, чтобы уложиться в срок.
+B1|collocation|work|set a goal|поставить цель|Set a realistic goal for yourself.|Поставь себе реалистичную цель.
+B1|collocation|work|make a suggestion|выдвинуть предложение|Can I make a suggestion?|Могу я кое-что предложить?
+B1|collocation|work|give feedback|давать обратную связь|Could you give me some feedback?|Можешь дать мне обратную связь?
+B1|collocation|work|take part in|участвовать в|I'd like to take part in the project.|Я хотел бы принять участие в проекте.
+B1|collocation|social|keep in touch|поддерживать связь|We keep in touch online.|Мы поддерживаем связь через интернет.
+B1|collocation|social|have an argument|поссориться, поспорить|They had an argument yesterday.|Они вчера поссорились.
+B1|collocation|social|make a good impression|произвести хорошее впечатление|I want to make a good impression.|Я хочу произвести хорошее впечатление.
+B2|collocation|work|conduct research|проводить исследование|They conduct research on language learning.|Они проводят исследования изучения языков.
+B2|collocation|work|draw a conclusion|сделать вывод|It's too early to draw a conclusion.|Слишком рано делать выводы.
+B2|collocation|work|address an issue|рассмотреть проблему|We need to address this issue.|Нам нужно разобраться с этой проблемой.
+B2|collocation|daily|take into account|учитывать|Take the cost into account.|Учитывай стоимость.
+B2|collocation|daily|have an impact on|влиять на|Sleep has an impact on memory.|Сон влияет на память.
+B2|collocation|daily|play a role|играть роль|Practice plays a key role in learning.|Практика играет ключевую роль в обучении.
+B2|collocation|daily|strike a balance|найти баланс|Try to strike a balance between work and rest.|Старайся найти баланс между работой и отдыхом.
+A2|spoken|social|Yep|ага, да (неформально)|A: Are you ready? B: Yep!|А: Ты готов? Б: Ага!
+A2|spoken|social|Nope|не-а, нет (неформально)|A: Have you seen it? B: Nope.|А: Ты это видел? Б: Не-а.
+A2|spoken|social|Oops|ой, упс|Oops, I dropped my phone!|Ой, я уронил телефон!
+A2|spoken|social|My bad|мой косяк, моя ошибка (неформально)|A: That's my cup. B: Oh, my bad.|А: Это моя чашка. Б: Ой, моя ошибка.
+A2|spoken|social|No way!|да ладно!, ни за что!|A: I won the competition. B: No way!|А: Я выиграл соревнование. Б: Да ладно!
+B1|spoken|social|Kinda|вроде, типа (неформально)|I'm kinda tired today.|Я сегодня вроде как устал.
+B1|spoken|social|Gonna|собираюсь (разговорное going to)|I'm gonna call her later.|Я собираюсь позвонить ей позже.
+B1|spoken|social|Wanna|хочу (разговорное want to)|Do you wanna grab a coffee?|Хочешь выпить кофе?
+B1|spoken|social|Gotta|нужно, должен (разговорное)|I've gotta go now.|Мне уже пора.
+B1|spoken|social|What's up?|как дела?, что случилось? (неформально)|A: Hey, what's up? B: Not much.|А: Привет, как дела? Б: Да ничего особенного.
+B1|spoken|social|Not my thing|не моё|A: Do you like camping? B: It's not my thing.|А: Любишь кемпинг? Б: Это не моё.
+B1|spoken|social|I'm in|я участвую, я за|A: Pizza tonight? B: I'm in!|А: Пицца вечером? Б: Я за!
+B1|spoken|social|You bet|ещё бы, конечно|A: Are you excited? B: You bet!|А: Ты в предвкушении? Б: Ещё бы!
+B1|spoken|social|Give me a sec|дай секундочку|Give me a sec, I'm almost ready.|Дай секундочку, я почти готов.
+B1|spoken|social|That's wild|вот это да (неформально)|A: He travelled for a year. B: That's wild!|А: Он путешествовал целый год. Б: Вот это да!
+B1|idiom|daily|a piece of cake|проще простого|The test was a piece of cake.|Тест был проще простого.
+B1|idiom|daily|under the weather|плохо себя чувствовать|I'm feeling a bit under the weather.|Я немного плохо себя чувствую.
+B1|idiom|daily|out of the blue|как гром среди ясного неба, неожиданно|She called me out of the blue.|Она позвонила совершенно неожиданно.
+B1|idiom|daily|break the ice|растопить лёд, снять напряжение|He told a joke to break the ice.|Он пошутил, чтобы снять напряжение.
+B1|idiom|daily|once in a blue moon|очень редко|We eat out once in a blue moon.|Мы очень редко едим вне дома.
+B1|idiom|daily|cost an arm and a leg|стоить целое состояние|That coat costs an arm and a leg.|Это пальто стоит целое состояние.
+B1|idiom|daily|on the same page|одинаково понимать ситуацию|Let's make sure we're on the same page.|Давай убедимся, что мы одинаково понимаем ситуацию.
+B1|idiom|daily|call it a day|закончить работу на сегодня|It's getting late. Let's call it a day.|Уже поздно. Давай закончим на сегодня.
+B1|idiom|daily|keep an eye on|присматривать, следить за|Can you keep an eye on my bag?|Можешь присмотреть за моей сумкой?
+B1|idiom|daily|on cloud nine|на седьмом небе от счастья|She's on cloud nine after getting the job.|Она на седьмом небе от счастья после получения работы.
+B2|idiom|daily|bite the bullet|решиться на неприятное|I finally bit the bullet and made the call.|Я наконец решился и позвонил.
+B2|idiom|daily|the ball is in your court|теперь твой ход|I've made my offer. The ball is in your court.|Я сделал предложение. Теперь твой ход.
+B2|idiom|daily|hit the nail on the head|попасть в точку|You've hit the nail on the head.|Ты попал в точку.
+B2|idiom|daily|get cold feet|струсить в последний момент|He got cold feet before the interview.|Он струсил перед собеседованием.
+B2|idiom|daily|go the extra mile|прилагать дополнительные усилия|She always goes the extra mile for her clients.|Она всегда делает больше необходимого для клиентов.
+B2|idiom|daily|a blessing in disguise|нет худа без добра|Losing that job was a blessing in disguise.|Потеря той работы в итоге оказалась к лучшему.
+B2|idiom|daily|read between the lines|читать между строк|You have to read between the lines.|Нужно читать между строк.
+B2|idiom|daily|the last straw|последняя капля|His rude comment was the last straw.|Его грубый комментарий стал последней каплей.
