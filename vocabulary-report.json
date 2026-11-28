@@ -1,0 +1,41 @@
+{
+  "old": 754,
+  "new": 2397,
+  "total": 3151,
+  "types": {
+    "word": 1875,
+    "expression": 245,
+    "phrasal": 274,
+    "collocation": 690,
+    "spoken": 39,
+    "idiom": 28
+  },
+  "levels": {
+    "A2": 1282,
+    "B1": 1263,
+    "B2": 148,
+    "A1": 458
+  },
+  "new_levels": {
+    "A1": 429,
+    "A2": 906,
+    "B1": 1015,
+    "B2": 47
+  },
+  "topics": {
+    "daily": 1172,
+    "travel": 242,
+    "food": 234,
+    "money": 140,
+    "work": 386,
+    "social": 514,
+    "feelings": 97,
+    "health": 167,
+    "tech": 199
+  },
+  "skipped": 49,
+  "duplicate_candidates_skipped": 162,
+  "new_context_exact": 2397,
+  "old_cards_preserved": true,
+  "content_notes": "Новая лексика и переводы составлены для Lexora; часть примеров создана по тематическим шаблонам, часть — индивидуально. Уровни CEFR ориентировочные. Внешние словарные базы не импортировались."
+}
